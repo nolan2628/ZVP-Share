@@ -1,0 +1,20 @@
+{
+  "id": "tangshuipian-mannequin-01",
+  "name": "糖水片美姿3 极简素体线稿 01（2000–2123）",
+  "name_en": "Tangshuipian Meizi 3 Minimal Mannequin 01 (2000-2123)",
+  "category": "Full",
+  "author": "bigcat-Pixel",
+  "license": "CC0-1.0",
+  "description": "糖水片美姿3 极简素体线稿系列第 1 包（编号 2000–2123，共 56 个站姿全身竖拍视角）。双层线稿：粗黑外轮廓 + 浅灰内部 3D 结构线（头部十字、躯干中线、肩肘腕髋膝踝关节环），纯白背景、无表情发丝衣褶；640×480 2-bit 遮罩，单包 ≤512 KiB。",
+  "description_en": "Meizi 3 minimal mannequin line art, pack 1 (2000-2123, 56 full-body standing views). Bold black silhouette + light-grey 3D construction lines (head cross, torso midline, joint rings) on pure white; 640x480 2-bit masks, <=512 KiB.",
+  "tags": [
+    "lineart",
+    "mannequin",
+    "minimal",
+    "3d",
+    "portrait",
+    "vertical",
+    "pose-guide",
+    "series"
+  ]
+}
