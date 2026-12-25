@@ -106,7 +106,7 @@ def test_build_site_outputs_valid_poses_catalog_and_bundles() -> None:
 
 
 def test_process_pose_issue_submission(tmp_path: Path) -> None:
-    sample_zppose = (REPO_ROOT / "poses" / "starter-half-grace" / "bundle.zppose").read_bytes()
+    sample_zppose = (REPO_ROOT / "poses" / "tangshuipian-feisty" / "bundle.zppose").read_bytes()
     att_url = "https://github.com/user-attachments/files/123/soft.zplook"
     body = f"""### 姿势包唯一 ID (pose_id)
 alice-sunset-walk
@@ -144,7 +144,7 @@ CC0-1.0
 
     with pytest.raises(ValueError, match="已存在"):
         build_pose_submission_payload(
-            body=body.replace("alice-sunset-walk", "starter-half-grace"),
+            body=body.replace("alice-sunset-walk", "tangshuipian-feisty"),
             poses_dir=REPO_ROOT / "poses",
             issue_author="alice-dev",
             fetcher=lambda url: sample_zppose,
