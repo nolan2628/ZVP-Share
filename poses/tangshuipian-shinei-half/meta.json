@@ -1,0 +1,13 @@
+{
+  "id": "tangshuipian-shinei-half",
+  "name": "室内半身",
+  "name_en": "室内半身",
+  "category": "Half",
+  "author": "vertex-trace",
+  "license": "CC0-1.0",
+  "description": "室内",
+  "description_en": "室内",
+  "tags": [
+    "half"
+  ]
+}
