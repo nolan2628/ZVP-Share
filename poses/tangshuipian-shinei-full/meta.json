@@ -1,0 +1,13 @@
+{
+  "id": "tangshuipian-shinei-full",
+  "name": "室内全身",
+  "name_en": "室内全身",
+  "category": "Full",
+  "author": "vertex-trace",
+  "license": "CC0-1.0",
+  "description": "室内全身姿势",
+  "description_en": "室内全身姿势",
+  "tags": [
+    "full"
+  ]
+}
